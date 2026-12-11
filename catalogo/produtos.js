@@ -18,7 +18,7 @@ const GRUPOS = [
         titulo: "Vestidos de noiva",
         descricao: "Do romantismo da renda à elegância de linhas minimalistas.",
         produtos: [
-          { ref: "NV-001", nome: "Clássico em renda", descricao: "Renda delicada e caimento atemporal para uma cerimônia inesquecível.", foto: "imagens/capa-card-noivas.png" },
+          { ref: "NV-001", nome: "Clássico em renda", descricao: "Renda delicada e caimento atemporal para uma cerimônia inesquecível.", foto: "imagens/vestido-frente.jpeg", fotos: ["imagens/vestido-frente.jpeg", "imagens/vestido1.jpeg", "imagens/vestido2.jpeg", "imagens/vestido3"] },
           { ref: "NV-002", nome: "Silhueta romântica", descricao: "Volume suave, acabamento delicado e presença em cada detalhe.", foto: "imagens/capa-card-noivas.png" },
           { ref: "NV-003", nome: "Elegância essencial", descricao: "Uma inspiração de linhas limpas para celebrar com leveza.", foto: "imagens/capa-card-noivas.png" },
           { ref: "NV-005", nome: "Romance em cada detalhe", descricao: "Uma proposta delicada para uma cerimônia cheia de significado.", foto: "imagens/capa-card-noivas.png" },

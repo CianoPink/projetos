@@ -73,6 +73,43 @@
         </div>
     </footer>
 
+    <div class="modal fade product-modal" id="product-modal" tabindex="-1" aria-labelledby="product-modal-title" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="eyebrow">Maison Gala · Detalhes da peça</span>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="product-modal-gallery">
+                        <div class="product-modal-main-photo">
+                            <button class="product-modal-image-button" id="product-modal-image-button" type="button" aria-label="Abrir foto ampliada">
+                                <img id="product-modal-image" src="" alt="">
+                                <span><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i> Ampliar foto</span>
+                            </button>
+                        </div>
+                        <div class="product-modal-thumbnails" id="product-modal-thumbnails" aria-label="Outras fotos do vestido"></div>
+                    </div>
+                    <div class="product-modal-copy">
+                        <span class="style-reference" id="product-modal-reference"></span>
+                        <h2 class="display-serif" id="product-modal-title"></h2>
+                        <p id="product-modal-description"></p>
+                        <a class="btn-gold d-inline-flex align-items-center justify-content-center gap-2" id="product-modal-whatsapp" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp" aria-hidden="true"></i> Consultar disponibilidade</a>
+                        <small class="product-modal-note">Imagens ilustrativas de referência. Consulte a equipe para confirmar modelos e disponibilidade.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-viewer" id="photo-viewer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização ampliada das fotos">
+        <button class="photo-viewer-close" type="button" aria-label="Fechar visualização"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        <button class="photo-viewer-arrow photo-viewer-previous" type="button" aria-label="Foto anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+        <img class="photo-viewer-image" id="photo-viewer-image" src="" alt="">
+        <button class="photo-viewer-arrow photo-viewer-next" type="button" aria-label="Próxima foto"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+        <span class="photo-viewer-count" id="photo-viewer-count" aria-live="polite"></span>
+    </div>
+
     <a class="whatsapp-float d-flex align-items-center justify-content-center" id="zap-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Fale com a Maison Gala pelo WhatsApp">
         <i class="bi bi-whatsapp" aria-hidden="true"></i>
     </a>
