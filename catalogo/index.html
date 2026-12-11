@@ -19,70 +19,74 @@
 </head>
 <body class="home-page">
     <header class="simple-header">
-        <nav class="container home-nav" aria-label="Navegação principal">
-            <a class="brand simple-brand" href="#inicio" id="marca">Maison Gala</a>
-            <div class="home-nav-links"><a href="#inicio">Início</a><a href="#colecoes">Coleções</a><a href="#como-funciona">Como alugar</a><a href="#duvidas">Dúvidas</a><a href="#visite">Visite-nos</a></div>
-            <a class="header-contact btn-gold" id="zap-nav" target="_blank" rel="noopener noreferrer">Agendar prova <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a>
+        <nav class="navbar navbar-expand-lg container home-nav" aria-label="Navegação principal">
+            <a class="navbar-brand brand simple-brand d-inline-flex align-items-center" href="#inicio" id="marca">Maison Gala</a>
+            <button class="navbar-toggler custom-toggler order-3" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Alternar menu de navegação"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse order-4 order-lg-1" id="menu-principal">
+                <div class="navbar-nav home-nav-links ms-lg-auto gap-lg-1"><a class="nav-link d-flex align-items-center" href="#inicio">Início</a><a class="nav-link d-flex align-items-center" href="#colecoes">Coleções</a><a class="nav-link d-flex align-items-center" href="#como-funciona">Como alugar</a><a class="nav-link d-flex align-items-center" href="#duvidas">Dúvidas</a><a class="nav-link d-flex align-items-center" href="#visite">Visite-nos</a></div>
+            </div>
+            <a class="header-contact btn-gold d-inline-flex align-items-center justify-content-center order-1 order-lg-2 ms-auto ms-lg-3 me-2 me-lg-0" id="zap-nav" data-zap-nav target="_blank" rel="noopener noreferrer">Agendar prova <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a>
         </nav>
     </header>
 
     <main>
-        <section class="home-hero" id="inicio" aria-labelledby="home-title">
+        <section class="home-hero d-flex align-items-center" id="inicio" aria-labelledby="home-title">
             <div class="home-hero-shade"></div><div class="container home-hero-content">
                 <div class="home-hero-copy"><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Maison Gala · Rio de Janeiro</span>
                     <h1 id="home-title">Para celebrar<br>do seu jeito, <em>com presença.</em></h1>
                     <p>Trajes especiais para histórias que merecem ser lembradas. Encontre o look da ocasião com uma equipe ao seu lado em cada detalhe.</p>
-                    <div class="hero-actions"><a class="btn-gold" id="hero-whatsapp" target="_blank" rel="noopener noreferrer">Agendar prova <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a><a class="hero-text-link" href="#colecoes">Descubra as coleções <i class="bi bi-arrow-down ms-1" aria-hidden="true"></i></a></div>
-                </div><span class="home-hero-caption">Casamentos · Festas · Formaturas</span>
-            </div>
-        </section>
-
-        <section class="home-collections container" id="colecoes" aria-labelledby="collections-title">
-            <div class="section-heading"><div><span class="eyebrow"><span class="eyebrow-line"></span> Encontre o seu look</span><h2 class="display-serif" id="collections-title">Uma ocasião,<br><em>muitas possibilidades.</em></h2></div><p>Da cerimônia à pista de dança,<br>há uma coleção esperando por você.</p></div>
-            <div class="home-card-grid" id="home-cards"></div>
-        </section>
-
-        <section class="home-promises"><div class="container"><div class="home-section-intro"><span class="eyebrow"><span class="eyebrow-line"></span> Cuidado em cada detalhe</span><h2 class="display-serif">Uma escolha especial,<br><em>com tranquilidade.</em></h2></div><div class="promise-grid">
-            <article><span>01</span><i class="bi bi-calendar2-heart" aria-hidden="true"></i><h3>Prova com hora marcada</h3><p>Um atendimento dedicado para experimentar opções com calma e encontrar o caimento que combina com você.</p></article>
-            <article><span>02</span><i class="bi bi-scissors" aria-hidden="true"></i><h3>Ajustes sob medida</h3><p>Nossa equipe orienta os ajustes necessários para que o traje fique confortável e pronto para a sua ocasião.</p></article>
-            <article><span>03</span><i class="bi bi-stars" aria-hidden="true"></i><h3>Peças cuidadas</h3><p>Cada peça passa por higienização e revisão antes de voltar à arara, para receber você em sua melhor forma.</p></article>
-        </div></div></section>
-
-        <section class="experience-section" id="como-funciona"><div class="container"><div class="experience-heading"><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Simples assim</span><h2 class="display-serif">Do primeiro oi<br>ao grande <em>dia.</em></h2><p>Planejar o look também pode ser leve. A gente acompanha você em cada etapa.</p></div><div class="experience-steps">
-            <article class="experience-step"><span class="step-number">01</span><i class="bi bi-search" aria-hidden="true"></i><h3>Escolha seu estilo</h3><p>Explore as coleções e salve os modelos que têm a sua cara.</p></article>
-            <article class="experience-step"><span class="step-number">02</span><i class="bi bi-chat-dots" aria-hidden="true"></i><h3>Consulte a data</h3><p>Fale com a equipe para conferir disponibilidade para o seu evento.</p></article>
-            <article class="experience-step"><span class="step-number">03</span><i class="bi bi-person-check" aria-hidden="true"></i><h3>Venha provar</h3><p>Experimente, escolha e combine os ajustes com nossa consultora.</p></article>
-            <article class="experience-step"><span class="step-number">04</span><i class="bi bi-bag-heart" aria-hidden="true"></i><h3>Retire e celebre</h3><p>Retire o traje na data combinada e aproveite cada instante.</p></article>
-        </div></div></section>
-
-        <section class="home-testimonial" aria-label="Depoimentos de clientes">
-            <div class="container testimonial-carousel" id="testimonial-carousel" aria-roledescription="carrossel">
-                <article class="testimonial-card testimonial-slide" aria-label="Depoimento 1 de 4">
-                    <img src="imagens/casal.png" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy">
-                    <div><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>O atendimento foi tão especial quanto o dia. Encontrei o vestido, me senti acolhida em cada prova e pude aproveitar tudo com o coração tranquilo.</blockquote><p class="testimonial-credit">Mariana A. <span>· Noiva Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
-                </article>
-                <article class="testimonial-card testimonial-slide" aria-label="Depoimento 2 de 4" hidden>
-                    <img src="imagens/casal2.jpeg" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy">
-                    <div><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>Foi muito bom encontrar opções para as madrinhas em um só lugar. A equipe ajudou a pensar nos modelos e nas cores para a cerimônia.</blockquote><p class="testimonial-credit">Camila R. <span>· Madrinha Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
-                </article>
-                <article class="testimonial-card testimonial-slide" aria-label="Depoimento 3 de 4" hidden>
-                    <img src="imagens/casal.png" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy">
-                    <div><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>Escolhi meu traje com calma e saí da prova sabendo que estava tudo encaminhado para o grande dia. Atendimento atencioso do começo ao fim.</blockquote><p class="testimonial-credit">Rafael M. <span>· Noivo Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
-                </article>
-                <article class="testimonial-card testimonial-slide" aria-label="Depoimento 4 de 4" hidden>
-                    <img src="imagens/casal2.jpeg" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy">
-                    <div><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>Encontramos roupas lindas para o cortejo das crianças. Elas ficaram confortáveis e a produção combinou perfeitamente com a festa.</blockquote><p class="testimonial-credit">Fernanda L. <span>· Cliente Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
-                </article>
-                <div class="testimonial-controls" aria-label="Controles dos depoimentos">
-                    <button class="testimonial-arrow" type="button" data-testimonial-previous aria-label="Depoimento anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
-                    <div class="testimonial-indicators" aria-label="Escolher depoimento"></div>
-                    <span class="testimonial-count" aria-live="polite">1 / 4</span>
-                    <button class="testimonial-arrow" type="button" data-testimonial-next aria-label="Próximo depoimento"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                    <div class="hero-actions d-flex flex-column flex-sm-row align-items-stretch align-items-sm-center gap-3 gap-lg-4"><a class="btn-gold d-inline-flex align-items-center justify-content-center" id="hero-whatsapp" target="_blank" rel="noopener noreferrer">Agendar prova <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a><a class="hero-text-link d-inline-flex align-items-center" href="#colecoes">Descubra as coleções <i class="bi bi-arrow-down ms-1" aria-hidden="true"></i></a></div>
+                    <span class="home-hero-caption">Casamentos · Festas · Formaturas</span>
                 </div>
             </div>
         </section>
 
-        <section class="faq-section" id="duvidas"><div class="container"><div class="row g-5"><div class="col-lg-4"><span class="eyebrow"><span class="eyebrow-line"></span> Antes de escolher</span><h2 class="display-serif">Perguntas<br><em>frequentes.</em></h2><p class="faq-intro">Se sua dúvida não estiver aqui, nossa equipe fica feliz em ajudar pelo WhatsApp.</p><a class="underlined-link" id="faq-whatsapp" target="_blank" rel="noopener noreferrer">Fale com a equipe <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a></div><div class="col-lg-8">
+        <section class="home-collections container" id="colecoes" aria-labelledby="collections-title">
+            <div class="row align-items-end g-3 section-heading"><div class="col-12 col-lg-7"><span class="eyebrow"><span class="eyebrow-line"></span> Encontre o seu look</span><h2 class="display-serif" id="collections-title">Uma ocasião,<br><em>muitas possibilidades.</em></h2></div><p class="col-12 col-lg-5">Da cerimônia à pista de dança,<br>há uma coleção esperando por você.</p></div>
+            <div class="row g-3 g-lg-4 home-card-grid" id="home-cards"></div>
+        </section>
+
+        <section class="home-promises"><div class="container"><div class="home-section-intro"><span class="eyebrow"><span class="eyebrow-line"></span> Cuidado em cada detalhe</span><h2 class="display-serif">Uma escolha especial,<br><em>com tranquilidade.</em></h2></div><div class="row g-4 promise-grid">
+            <div class="col-12 col-md-4"><article><span>01</span><i class="bi bi-calendar2-heart" aria-hidden="true"></i><h3>Prova com hora marcada</h3><p>Um atendimento dedicado para experimentar opções com calma e encontrar o caimento que combina com você.</p></article></div>
+            <div class="col-12 col-md-4"><article><span>02</span><i class="bi bi-scissors" aria-hidden="true"></i><h3>Ajustes sob medida</h3><p>Nossa equipe orienta os ajustes necessários para que o traje fique confortável e pronto para a sua ocasião.</p></article></div>
+            <div class="col-12 col-md-4"><article><span>03</span><i class="bi bi-stars" aria-hidden="true"></i><h3>Peças cuidadas</h3><p>Cada peça passa por higienização e revisão antes de voltar à arara, para receber você em sua melhor forma.</p></article></div>
+        </div></div></section>
+
+        <section class="experience-section" id="como-funciona"><div class="container"><div class="experience-heading"><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Simples assim</span><h2 class="display-serif">Do primeiro oi<br>ao grande <em>dia.</em></h2><p>Planejar o look também pode ser leve. A gente acompanha você em cada etapa.</p></div><div class="row g-4 experience-steps">
+            <article class="col-12 col-sm-6 col-xl-3 experience-step"><span class="step-number">01</span><i class="bi bi-search" aria-hidden="true"></i><h3>Escolha seu estilo</h3><p>Explore as coleções e salve os modelos que têm a sua cara.</p></article>
+            <article class="col-12 col-sm-6 col-xl-3 experience-step"><span class="step-number">02</span><i class="bi bi-chat-dots" aria-hidden="true"></i><h3>Consulte a data</h3><p>Fale com a equipe para conferir disponibilidade para o seu evento.</p></article>
+            <article class="col-12 col-sm-6 col-xl-3 experience-step"><span class="step-number">03</span><i class="bi bi-person-check" aria-hidden="true"></i><h3>Venha provar</h3><p>Experimente, escolha e combine os ajustes com nossa consultora.</p></article>
+            <article class="col-12 col-sm-6 col-xl-3 experience-step"><span class="step-number">04</span><i class="bi bi-bag-heart" aria-hidden="true"></i><h3>Retire e celebre</h3><p>Retire o traje na data combinada e aproveite cada instante.</p></article>
+        </div></div></section>
+
+        <section class="home-testimonial" aria-label="Depoimentos de clientes">
+            <div class="container testimonial-carousel" id="testimonial-carousel" aria-roledescription="carrossel">
+                <article class="row align-items-center g-4 testimonial-card testimonial-slide" aria-label="Depoimento 1 de 4">
+                    <div class="col-12 col-lg-5"><img src="imagens/casal.png" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy"></div>
+                    <div class="col-12 col-lg-7"><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>O atendimento foi tão especial quanto o dia. Encontrei o vestido, me senti acolhida em cada prova e pude aproveitar tudo com o coração tranquilo.</blockquote><p class="testimonial-credit">Mariana A. <span>· Noiva Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
+                </article>
+                <article class="row align-items-center g-4 testimonial-card testimonial-slide" aria-label="Depoimento 2 de 4" hidden>
+                    <div class="col-12 col-lg-5"><img src="imagens/casal2.jpeg" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy"></div>
+                    <div class="col-12 col-lg-7"><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>Foi muito bom encontrar opções para as madrinhas em um só lugar. A equipe ajudou a pensar nos modelos e nas cores para a cerimônia.</blockquote><p class="testimonial-credit">Camila R. <span>· Madrinha Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
+                </article>
+                <article class="row align-items-center g-4 testimonial-card testimonial-slide" aria-label="Depoimento 3 de 4" hidden>
+                    <div class="col-12 col-lg-5"><img src="imagens/casal.png" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy"></div>
+                    <div class="col-12 col-lg-7"><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>Escolhi meu traje com calma e saí da prova sabendo que estava tudo encaminhado para o grande dia. Atendimento atencioso do começo ao fim.</blockquote><p class="testimonial-credit">Rafael M. <span>· Noivo Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
+                </article>
+                <article class="row align-items-center g-4 testimonial-card testimonial-slide" aria-label="Depoimento 4 de 4" hidden>
+                    <div class="col-12 col-lg-5"><img src="imagens/casal2.jpeg" alt="Imagem ilustrativa de casal em traje de casamento" loading="lazy"></div>
+                    <div class="col-12 col-lg-7"><span class="eyebrow"><span class="eyebrow-line"></span> Histórias para guardar</span><div class="quote-mark" aria-hidden="true">“</div><blockquote>Encontramos roupas lindas para o cortejo das crianças. Elas ficaram confortáveis e a produção combinou perfeitamente com a festa.</blockquote><p class="testimonial-credit">Fernanda L. <span>· Cliente Maison Gala</span></p><small>Depoimento e imagem ilustrativos para esta demonstração.</small></div>
+                </article>
+                <div class="testimonial-controls d-flex align-items-center gap-1" aria-label="Controles dos depoimentos">
+                    <button class="testimonial-arrow d-flex align-items-center justify-content-center" type="button" data-testimonial-previous aria-label="Depoimento anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+                    <div class="testimonial-indicators d-flex align-items-center gap-0 ms-auto" aria-label="Escolher depoimento"></div>
+                    <span class="testimonial-count" aria-live="polite">1 / 4</span>
+                    <button class="testimonial-arrow d-flex align-items-center justify-content-center" type="button" data-testimonial-next aria-label="Próximo depoimento"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section" id="duvidas"><div class="container"><div class="row gy-5 gx-lg-5"><div class="col-lg-4"><span class="eyebrow"><span class="eyebrow-line"></span> Antes de escolher</span><h2 class="display-serif">Perguntas<br><em>frequentes.</em></h2><p class="faq-intro">Se sua dúvida não estiver aqui, nossa equipe fica feliz em ajudar pelo WhatsApp.</p><a class="underlined-link d-inline-flex align-items-center" id="faq-whatsapp" target="_blank" rel="noopener noreferrer">Fale com a equipe <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a></div><div class="col-lg-8">
             <details class="faq-item"><summary>Com quanta antecedência devo reservar?</summary><p>Assim que tiver a data do evento, vale entrar em contato. A disponibilidade varia conforme a procura e a época do ano; para casamentos e formaturas, recomendamos começar a busca com alguns meses de antecedência.</p></details>
             <details class="faq-item"><summary>Como funcionam as provas e os ajustes?</summary><p>As provas são feitas com horário marcado para que você receba atenção exclusiva. Nossa equipe avalia o caimento e orienta os ajustes possíveis para cada modelo e prazo.</p></details>
             <details class="faq-item"><summary>Preciso pagar sinal para reservar?</summary><p>A reserva é confirmada após a escolha do traje e a assinatura do contrato, com o pagamento do sinal previsto nas condições do aluguel. Consulte a equipe para conhecer as opções e prazos.</p></details>
@@ -90,12 +94,13 @@
             <details class="faq-item"><summary>Quando retiro e devolvo o traje?</summary><p>As datas de retirada e devolução são combinadas no momento da reserva e ficam registradas no contrato. Assim você pode se organizar com antecedência para curtir o evento sem correria.</p></details>
         </div></div></div></section>
 
-        <section class="home-location" id="visite"><div class="container location-grid"><div><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Um encontro especial</span><h2 class="display-serif">Sua próxima<br>prova começa <em>aqui.</em></h2><p>Venha conhecer o nosso espaço e experimentar com calma. Atendemos com hora marcada para preparar tudo para a sua visita.</p><a class="btn-gold" id="location-whatsapp" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp <i class="bi bi-whatsapp ms-2" aria-hidden="true"></i></a></div><div class="location-details"><div><i class="bi bi-geo-alt" aria-hidden="true"></i><p><strong>Maison Gala</strong><br>Rua das Laranjeiras, 215 · Laranjeiras<br>Rio de Janeiro — RJ</p></div><div><i class="bi bi-clock" aria-hidden="true"></i><p><strong>Horários</strong><br>Ter a sex, das 10h às 19h<br>Sábados, das 10h às 16h · com agendamento</p></div><a class="map-card" href="https://maps.google.com/?q=Rua+das+Laranjeiras+215+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer" aria-label="Abrir localização ilustrativa no Google Maps"><i class="bi bi-map" aria-hidden="true"></i><span>Encontre a Maison Gala <small>Ver localização no mapa</small></span><i class="bi bi-arrow-up-right ms-auto" aria-hidden="true"></i></a><small class="location-demo-note">Endereço e mapa ilustrativos deste modelo demonstrativo.</small></div></div></section>
+        <section class="home-location" id="visite"><div class="container"><div class="row align-items-center gy-5 gx-lg-5 location-grid"><div class="col-12 col-lg-6"><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Um encontro especial</span><h2 class="display-serif">Sua próxima<br>prova começa <em>aqui.</em></h2><p>Venha conhecer o nosso espaço e experimentar com calma. Atendemos com hora marcada para preparar tudo para a sua visita.</p><a class="btn-gold d-inline-flex align-items-center justify-content-center" id="location-whatsapp" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp <i class="bi bi-whatsapp ms-2" aria-hidden="true"></i></a></div><div class="col-12 col-lg-6 location-details d-flex flex-column gap-3"><div class="d-flex align-items-start gap-3"><i class="bi bi-geo-alt" aria-hidden="true"></i><p><strong>Maison Gala</strong><br>Rua das Laranjeiras, 215 · Laranjeiras<br>Rio de Janeiro — RJ</p></div><div class="d-flex align-items-start gap-3"><i class="bi bi-clock" aria-hidden="true"></i><p><strong>Horários</strong><br>Ter a sex, das 10h às 19h<br>Sábados, das 10h às 16h · com agendamento</p></div><a class="map-card d-flex align-items-center gap-3" href="https://maps.google.com/?q=Rua+das+Laranjeiras+215+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer" aria-label="Abrir localização ilustrativa no Google Maps"><i class="bi bi-map" aria-hidden="true"></i><span>Encontre a Maison Gala <small>Ver localização no mapa</small></span><i class="bi bi-arrow-up-right ms-auto" aria-hidden="true"></i></a><small class="location-demo-note">Endereço e mapa ilustrativos deste modelo demonstrativo.</small></div></div></div></section>
 
-        <section class="closing-section"><span class="closing-monogram" aria-hidden="true">M</span><div class="container"><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> O próximo convite pode ser seu</span><h2 class="display-serif">Vista-se para<br><em>se lembrar.</em></h2><a class="btn-gold" id="closing-whatsapp" target="_blank" rel="noopener noreferrer">Agendar minha prova <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a></div></section>
+        <section class="closing-section"><span class="closing-monogram" aria-hidden="true">M</span><div class="container"><span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> O próximo convite pode ser seu</span><h2 class="display-serif">Vista-se para<br><em>se lembrar.</em></h2><a class="btn-gold d-inline-flex align-items-center justify-content-center" id="closing-whatsapp" target="_blank" rel="noopener noreferrer">Agendar minha prova <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a></div></section>
     </main>
 
-    <footer class="home-footer full-home-footer"><div class="container footer-main"><div><a class="brand footer-brand" href="#inicio" id="marca-rodape">Maison Gala</a><p>Trajes para celebrar o que importa.<br>Rio de Janeiro · RJ</p></div><div class="footer-links"><a href="#colecoes">Coleções</a><a href="#como-funciona">Como alugar</a><a href="#duvidas">Perguntas frequentes</a><a href="#visite">Visite-nos</a></div><div class="footer-social"><span>Vamos conversar?</span><a id="zap-footer" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a></div><div class="footer-bottom"><span>&copy; <span id="ano"></span> Maison Gala. Todos os direitos reservados.</span><a href="#privacidade" onclick="return false">Política de privacidade</a><span class="demo-credit">Site demonstrativo fictício criado por <img src="imagens/cianopink-logo.svg" alt="CianoPink"></span></div></div></footer>
+    <footer class="home-footer full-home-footer"><div class="container"><div class="row g-4 footer-main"><div class="col-12 col-md-4"><a class="brand footer-brand d-inline-flex align-items-center" href="#inicio" id="marca-rodape">Maison Gala</a><p>Trajes para celebrar o que importa.<br>Rio de Janeiro · RJ</p></div><div class="col-12 col-md-4"><div class="row g-2 footer-links"><div class="col-6"><a class="d-inline-flex align-items-center" href="#colecoes">Coleções</a></div><div class="col-6"><a class="d-inline-flex align-items-center" href="#como-funciona">Como alugar</a></div><div class="col-6"><a class="d-inline-flex align-items-center" href="#duvidas">Perguntas frequentes</a></div><div class="col-6"><a class="d-inline-flex align-items-center" href="#visite">Visite-nos</a></div></div></div><div class="col-12 col-md-4 footer-social d-flex flex-column align-items-start gap-2"><span>Vamos conversar?</span><a class="d-inline-flex align-items-center" id="zap-footer" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a><a class="d-inline-flex align-items-center" href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a></div><div class="col-12 footer-bottom d-flex flex-wrap align-items-center justify-content-between gap-2"><span>&copy; <span id="ano"></span> Maison Gala. Todos os direitos reservados.</span><a class="d-inline-flex align-items-center" href="#privacidade" onclick="return false">Política de privacidade</a><span class="demo-credit d-inline-flex align-items-center gap-2">Site demonstrativo fictício criado por <img src="imagens/cianopink-logo.svg" alt="CianoPink"></span></div></div></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="produtos.js"></script><script src="script.js"></script>
 </body>
 </html>

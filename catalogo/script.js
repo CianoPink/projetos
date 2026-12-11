@@ -44,6 +44,7 @@
   document.getElementById("marca-rodape").textContent = CONFIG.loja;
   document.getElementById("ano").textContent = new Date().getFullYear();
   document.getElementById("zap-nav").href = whatsappUrl;
+  document.querySelectorAll("[data-zap-nav]").forEach((link) => { link.href = whatsappUrl; });
   document.getElementById("zap-footer").href = whatsappUrl;
   ["hero-whatsapp", "faq-whatsapp", "location-whatsapp", "closing-whatsapp"].forEach((id) => {
     const link = document.getElementById(id);
@@ -52,15 +53,22 @@
   });
 
   cards.innerHTML = GRUPOS.map((grupo) =>
-    '<a class="home-card" href="colecao.html?grupo=' + encodeURIComponent(grupo.id) + '">' +
+    '<div class="col-12 col-md-6"><a class="home-card d-flex align-items-end" href="colecao.html?grupo=' + encodeURIComponent(grupo.id) + '">' +
       '<img src="' + grupo.foto + '" alt="" loading="lazy">' +
       '<span class="home-card-shade" aria-hidden="true"></span>' +
       '<span class="home-card-number">' + grupo.numero + ' <i class="bi bi-dash" aria-hidden="true"></i> 04</span>' +
-      '<span class="home-card-copy">' +
+      '<span class="home-card-copy d-flex flex-column align-items-start">' +
         '<span class="home-card-kicker">' + grupo.destaque + '</span>' +
         '<span class="home-card-title">' + grupo.titulo + '</span>' +
-        '<span class="home-card-link">Explorar coleção <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></span>' +
+        '<span class="home-card-link d-inline-flex align-items-center">Explorar coleção <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></span>' +
       '</span>' +
-    '</a>'
+    '</a></div>'
   ).join("");
+
+  document.querySelectorAll("#menu-principal .nav-link").forEach((link) => {
+    link.addEventListener("click", () => {
+      const menu = document.getElementById("menu-principal");
+      bootstrap.Collapse.getOrCreateInstance(menu).hide();
+    });
+  });
 })();

@@ -185,7 +185,7 @@ const GRUPOS = [
         titulo: "Vestidos de festa infantil",
         descricao: "Modelos especiais para celebrações em família.",
         produtos: [
-          { ref: "PD-005", nome: "Vestido infantil de festa", descricao: "Uma referência clássica para ocasiões especiais.", foto: "imagens//vestido-festa-infantil.png" }
+          { ref: "PD-005", nome: "Vestido infantil de festa", descricao: "Uma referência clássica para ocasiões especiais.", foto: "imagens/vestido-festa-infantil.png" }
         ]
       },
       {
