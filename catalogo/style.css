@@ -132,7 +132,7 @@ a { color: inherit; }
     min-height: clamp(540px, calc(100svh - 77px), 790px);
     overflow: hidden;
     color: #fff;
-    background: var(--pine) url("imagens/hero.png") center 13%/cover no-repeat;
+    background: var(--pine) url("imagens/hero-desktop.webp") 72% 13%/cover no-repeat;
 }
 .home-hero-shade {
     position: absolute;
@@ -386,6 +386,7 @@ a { color: inherit; }
 .photo-viewer-count { position: absolute; bottom: 1rem; left: 50%; color: rgba(255,255,255,.8); font-size: .85rem; transform: translateX(-50%); }
 
 @media (max-width: 767.98px) {
+    .home-hero { background-image: url("imagens/hero-mobile.webp"); background-position: center 12%; }
     .product-modal .modal-body { grid-template-columns: 1fr; gap: .75rem; }
     .product-modal-main-photo { min-height: 270px; max-height: 48vh; }
     .product-modal-image-button img { max-height: 48vh; }

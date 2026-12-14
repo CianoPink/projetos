@@ -10,7 +10,7 @@ const GRUPOS = [
     titulo: "Noivas",
     destaque: "O vestido para o seu grande dia",
     descricao: "Uma seleção de silhuetas, tecidos e detalhes para encontrar o vestido que traduz a sua história.",
-    foto: "imagens/capa-sessao-noivas.jpeg",
+    foto: "imagens/capa-sessao-noivas.webp",
     
     sections: [
       {
@@ -18,10 +18,10 @@ const GRUPOS = [
         titulo: "Vestidos de noiva",
         descricao: "Do romantismo da renda à elegância de linhas minimalistas.",
         produtos: [
-          { ref: "NV-001", nome: "Clássico em renda", descricao: "Renda delicada e caimento atemporal para uma cerimônia inesquecível.", foto: "imagens/vestido-frente.jpeg", fotos: ["imagens/vestido-frente.jpeg", "imagens/vestido1.jpeg", "imagens/vestido2.jpeg", "imagens/vestido3"] },
-          { ref: "NV-002", nome: "Silhueta romântica", descricao: "Volume suave, acabamento delicado e presença em cada detalhe.", foto: "imagens/capa-card-noivas.png" },
-          { ref: "NV-003", nome: "Elegância essencial", descricao: "Uma inspiração de linhas limpas para celebrar com leveza.", foto: "imagens/capa-card-noivas.png" },
-          { ref: "NV-005", nome: "Romance em cada detalhe", descricao: "Uma proposta delicada para uma cerimônia cheia de significado.", foto: "imagens/capa-card-noivas.png" },
+          { ref: "NV-001", nome: "Clássico em renda", descricao: "Renda delicada e caimento atemporal para uma cerimônia inesquecível.", foto: "imagens/vestido-frente.webp", fotos: ["imagens/vestido-frente.webp", "imagens/vestido1.webp", "imagens/vestido2.webp", "imagens/vestido3.webp"] },
+          { ref: "NV-002", nome: "Silhueta romântica", descricao: "Volume suave, acabamento delicado e presença em cada detalhe.", foto: "imagens/capa-card-noivas.webp" },
+          { ref: "NV-003", nome: "Elegância essencial", descricao: "Uma inspiração de linhas limpas para celebrar com leveza.", foto: "imagens/capa-card-noivas.webp" },
+          { ref: "NV-005", nome: "Romance em cada detalhe", descricao: "Uma proposta delicada para uma cerimônia cheia de significado.", foto: "imagens/capa-card-noivas.webp" },
         ]
       },
       {
@@ -40,17 +40,17 @@ const GRUPOS = [
     titulo: "Madrinhas e mães",
     destaque: "Elegância para celebrar junto",
     descricao: "Vestidos para madrinhas, mães dos noivos e convidadas, em diferentes comprimentos, cores e estilos.",
-    foto: "imagens/capa-madrinha.png",
+    foto: "imagens/capa-madrinha.webp",
     sections: [
       {
         id: "vestidos-de-madrinha",
         titulo: "Vestidos de madrinha",
         descricao: "Longos de gala em tons que conversam com a paleta da celebração.",
         produtos: [
-          { ref: "MM-001", nome: "Longo rosa de cerimônia", descricao: "Uma inspiração fluida para composições de madrinhas.", foto: "imagens/madrinha.jpeg" },
-          { ref: "MM-002", nome: "Longo verde esmeralda", descricao: "Cor profunda e caimento elegante para celebrações noturnas.", foto: "imagens/madrinha.jpeg" },
-          { ref: "MM-008", nome: "Longo para cerimônia ao entardecer", descricao: "Uma silhueta fluida para acompanhar a celebração com leveza.", foto: "imagens/madrinha.jpeg" },
-          { ref: "MM-009", nome: "Elegância em tom rosé", descricao: "Uma opção romântica para compor a paleta do cortejo.", foto: "imagens/madrinha.jpeg" }
+          { ref: "MM-001", nome: "Longo rosa de cerimônia", descricao: "Uma inspiração fluida para composições de madrinhas.", foto: "imagens/madrinha.webp" },
+          { ref: "MM-002", nome: "Longo verde esmeralda", descricao: "Cor profunda e caimento elegante para celebrações noturnas.", foto: "imagens/madrinha.webp" },
+          { ref: "MM-008", nome: "Longo para cerimônia ao entardecer", descricao: "Uma silhueta fluida para acompanhar a celebração com leveza.", foto: "imagens/madrinha.webp" },
+          { ref: "MM-009", nome: "Elegância em tom rosé", descricao: "Uma opção romântica para compor a paleta do cortejo.", foto: "imagens/madrinha.webp" }
         ]
       },
       {
@@ -58,7 +58,7 @@ const GRUPOS = [
         titulo: "Vestidos para mães",
         descricao: "Opções para mães da noiva e do noivo, com mais cobertura e tons sóbrios.",
         produtos: [
-          { ref: "MM-003", nome: "Elegância em azul profundo", descricao: "Uma proposta sofisticada, com mangas e cobertura equilibrada.", foto: "imagens/mae.png" }
+          { ref: "MM-003", nome: "Elegância em azul profundo", descricao: "Uma proposta sofisticada, com mangas e cobertura equilibrada.", foto: "imagens/mae.webp" }
         ]
       },
       {
@@ -66,7 +66,7 @@ const GRUPOS = [
         titulo: "Vestidos de formatura",
         descricao: "Modelos para celebrar conquistas com personalidade.",
         produtos: [
-          { ref: "MM-004", nome: "Longo de festa", descricao: "Uma inspiração de gala para uma noite especial.", foto: "imagens/mae.png" }
+          { ref: "MM-004", nome: "Longo de festa", descricao: "Uma inspiração de gala para uma noite especial.", foto: "imagens/mae.webp" }
         ]
       },
       {
@@ -74,7 +74,7 @@ const GRUPOS = [
         titulo: "Vestidos de festa",
         descricao: "Silhuetas midi e curtas para diferentes ocasiões.",
         produtos: [
-          { ref: "MM-005", nome: "Midi em verde profundo", descricao: "Uma opção elegante para cerimônias e recepções.", foto: "imagens/mae.png" }
+          { ref: "MM-005", nome: "Midi em verde profundo", descricao: "Uma opção elegante para cerimônias e recepções.", foto: "imagens/mae.webp" }
         ]
       },
       {
@@ -82,7 +82,7 @@ const GRUPOS = [
         titulo: "Plus size",
         descricao: "Uma categoria própria, com diferentes estilos e atenção ao caimento.",
         produtos: [
-          { ref: "MM-006", nome: "Vestido de festa plus size", descricao: "Uma inspiração de gala pensada para valorizar diferentes silhuetas.", foto: "imagens/mae.png" }
+          { ref: "MM-006", nome: "Vestido de festa plus size", descricao: "Uma inspiração de gala pensada para valorizar diferentes silhuetas.", foto: "imagens/mae.webp" }
         ]
       },
       {
@@ -90,7 +90,7 @@ const GRUPOS = [
         titulo: "Acessórios",
         descricao: "Clutches, bijuterias, estolas, sapatos e tiaras para finalizar a produção.",
         produtos: [
-          { ref: "MM-007", nome: "Detalhes para a ocasião", descricao: "Acessórios para compor o visual com harmonia.", foto: "imagens/acessorios-madrinha.jpeg" }
+          { ref: "MM-007", nome: "Detalhes para a ocasião", descricao: "Acessórios para compor o visual com harmonia.", foto: "imagens/acessorios-madrinha.webp" }
         ]
       }
     ]
@@ -101,17 +101,17 @@ const GRUPOS = [
     titulo: "Noivos e padrinhos",
     destaque: "Alfaiataria para grandes ocasiões",
     descricao: "Do black tie às cerimônias diurnas, explore trajes formais e acessórios para o cortejo.",
-    foto: "imagens/Smoking clássico com lapela de cetim.png",
+    foto: "imagens/Smoking clássico com lapela de cetim.webp",
     sections: [
       {
         id: "smokings",
         titulo: "Smokings",
         descricao: "Black tie clássico, azul-noite e versões contemporâneas.",
         produtos: [
-          { ref: "NP-001", nome: "Smoking clássico com lapela de cetim", descricao: "Uma referência atemporal para eventos black tie.", foto: "imagens/Smoking clássico com lapela de cetim.png" },
-          { ref: "NP-002", nome: "Smoking azul-noite", descricao: "Uma leitura contemporânea da alfaiataria formal.", foto: "imagens/Smoking azul-noite.png" },
-          { ref: "NP-003", nome: "Smoking trespassado", descricao: "Estrutura marcante para ocasiões de gala.", foto: "imagens/Smoking trespassado.jpeg" },
-          { ref: "NP-011", nome: "Smoking para celebração black tie", descricao: "Uma escolha clássica para cerimônias e noites de gala.", foto: "imagens/Smoking clássico com lapela de cetim.png" }
+          { ref: "NP-001", nome: "Smoking clássico com lapela de cetim", descricao: "Uma referência atemporal para eventos black tie.", foto: "imagens/Smoking clássico com lapela de cetim.webp" },
+          { ref: "NP-002", nome: "Smoking azul-noite", descricao: "Uma leitura contemporânea da alfaiataria formal.", foto: "imagens/Smoking azul-noite.webp" },
+          { ref: "NP-003", nome: "Smoking trespassado", descricao: "Estrutura marcante para ocasiões de gala.", foto: "imagens/Smoking trespassado.webp" },
+          { ref: "NP-011", nome: "Smoking para celebração black tie", descricao: "Uma escolha clássica para cerimônias e noites de gala.", foto: "imagens/Smoking clássico com lapela de cetim.webp" }
         ]
       },
       {
@@ -119,10 +119,10 @@ const GRUPOS = [
         titulo: "Ternos de gala",
         descricao: "Alfaiataria clássica em tons sóbrios e cortes elegantes.",
         produtos: [
-          { ref: "NP-004", nome: "Terno cinza-chumbo", descricao: "Uma escolha versátil para cerimônias formais.", foto: "imagens/Terno de gala cinza-chumbo.jpeg" },
-          { ref: "NP-005", nome: "Terno azul-marinho", descricao: "Elegância clássica em uma tonalidade profunda.", foto: "imagens/Terno azul-marinho.jpeg" },
-          { ref: "NP-006", nome: "Terno de três peças", descricao: "Colete e acabamento tradicional para um visual completo.", foto: "imagens/Terno clássico de três peças.jpeg" },
-          { ref: "NP-012", nome: "Alfaiataria para momentos especiais", descricao: "Uma composição clássica para celebrar com elegância.", foto: "imagens/Terno azul-marinho.jpeg" }
+          { ref: "NP-004", nome: "Terno cinza-chumbo", descricao: "Uma escolha versátil para cerimônias formais.", foto: "imagens/Terno de gala cinza-chumbo.webp" },
+          { ref: "NP-005", nome: "Terno azul-marinho", descricao: "Elegância clássica em uma tonalidade profunda.", foto: "imagens/Terno azul-marinho.webp" },
+          { ref: "NP-006", nome: "Terno de três peças", descricao: "Colete e acabamento tradicional para um visual completo.", foto: "imagens/Terno clássico de três peças.webp" },
+          { ref: "NP-012", nome: "Alfaiataria para momentos especiais", descricao: "Uma composição clássica para celebrar com elegância.", foto: "imagens/Terno azul-marinho.webp" }
         ]
       },
       {
@@ -130,7 +130,7 @@ const GRUPOS = [
         titulo: "Fraques e casacas",
         descricao: "Trajes de cerimônia para eventos formais e celebrações durante o dia.",
         produtos: [
-          { ref: "NP-007", nome: "Fraque para cerimônias de dia", descricao: "Uma referência tradicional para cerimônias diurnas.", foto: "imagens/Fraque para cerimônias de dia.jpeg" }
+          { ref: "NP-007", nome: "Fraque para cerimônias de dia", descricao: "Uma referência tradicional para cerimônias diurnas.", foto: "imagens/Fraque para cerimônias de dia.webp" }
         ]
       },
       {
@@ -138,8 +138,8 @@ const GRUPOS = [
         titulo: "Casamento e formatura",
         descricao: "Ternos em cores claras e tons de azul para celebrações especiais.",
         produtos: [
-          { ref: "NP-008", nome: "Terno azul para celebrações", descricao: "Uma proposta contemporânea para casamentos e formaturas.", foto: "imagens/Terno azul-marinho.jpeg" },
-          { ref: "NP-009", nome: "Terno clássico com colete", descricao: "Uma composição elegante para o noivo ou padrinho.", foto: "imagens/Terno clássico de três peças.jpeg" }
+          { ref: "NP-008", nome: "Terno azul para celebrações", descricao: "Uma proposta contemporânea para casamentos e formaturas.", foto: "imagens/Terno azul-marinho.webp" },
+          { ref: "NP-009", nome: "Terno clássico com colete", descricao: "Uma composição elegante para o noivo ou padrinho.", foto: "imagens/Terno clássico de três peças.webp" }
         ]
       },
       {
@@ -158,16 +158,16 @@ const GRUPOS = [
     titulo: "Pajens e daminhas",
     destaque: "Pequenos detalhes, grandes memórias",
     descricao: "Trajes para o cortejo infantil, com conforto e delicadeza para acompanhar a celebração.",
-    foto: "imagens/capa-daminha-pajem.png",
+    foto: "imagens/capa-daminha-pajem.webp",
     sections: [
       {
         id: "pajens",
         titulo: "Pajens",
         descricao: "Mini smokings e terninhos para os pequenos integrantes do cortejo.",
         produtos: [
-          { ref: "PD-001", nome: "Terninho de cerimônia", descricao: "Uma inspiração clássica para acompanhar o cortejo.", foto: "imagens/pajem-referencia.jpeg" },
-          { ref: "PD-002", nome: "Mini traje com gravata", descricao: "Composição elegante com detalhes delicados.", foto: "imagens/pajem-referencia.jpeg"},
-          { ref: "PD-007", nome: "Terno infantil clássico", descricao: "Uma proposta confortável para acompanhar a cerimônia.", foto: "imagens/pajem-referencia.jpeg" }
+          { ref: "PD-001", nome: "Terninho de cerimônia", descricao: "Uma inspiração clássica para acompanhar o cortejo.", foto: "imagens/pajem-referencia.webp" },
+          { ref: "PD-002", nome: "Mini traje com gravata", descricao: "Composição elegante com detalhes delicados.", foto: "imagens/pajem-referencia.webp"},
+          { ref: "PD-007", nome: "Terno infantil clássico", descricao: "Uma proposta confortável para acompanhar a cerimônia.", foto: "imagens/pajem-referencia.webp" }
         ]
       },
       {
@@ -175,9 +175,9 @@ const GRUPOS = [
         titulo: "Daminhas",
         descricao: "Vestidos e combinações leves para as pequenas.",
         produtos: [
-          { ref: "PD-003", nome: "Vestido de daminha", descricao: "Uma inspiração delicada para a entrada da cerimônia.", foto: "imagens/daminha.png" },
-          { ref: "PD-004", nome: "Saia com colete", descricao: "Uma alternativa charmosa para compor o cortejo.", foto: "imagens/daminha.png" },
-          { ref: "PD-008", nome: "Vestido leve para o cortejo", descricao: "Um visual delicado para as pequenas celebrarem com conforto.", foto: "imagens/daminha.png" }
+          { ref: "PD-003", nome: "Vestido de daminha", descricao: "Uma inspiração delicada para a entrada da cerimônia.", foto: "imagens/daminha.webp" },
+          { ref: "PD-004", nome: "Saia com colete", descricao: "Uma alternativa charmosa para compor o cortejo.", foto: "imagens/daminha.webp" },
+          { ref: "PD-008", nome: "Vestido leve para o cortejo", descricao: "Um visual delicado para as pequenas celebrarem com conforto.", foto: "imagens/daminha.webp" }
         ]
       },
       {
@@ -185,7 +185,7 @@ const GRUPOS = [
         titulo: "Vestidos de festa infantil",
         descricao: "Modelos especiais para celebrações em família.",
         produtos: [
-          { ref: "PD-005", nome: "Vestido infantil de festa", descricao: "Uma referência clássica para ocasiões especiais.", foto: "imagens/vestido-festa-infantil.png" }
+          { ref: "PD-005", nome: "Vestido infantil de festa", descricao: "Uma referência clássica para ocasiões especiais.", foto: "imagens/vestido-festa-infantil.webp" }
         ]
       },
       {
